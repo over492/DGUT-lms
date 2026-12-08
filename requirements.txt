@@ -1,0 +1,3 @@
+# 运行时零依赖：Python 3.10+ 标准库 + tkinter（官方安装包自带）
+# 只有把源码打包成 exe 时才需要：
+pyinstaller>=6.0
